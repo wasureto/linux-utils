@@ -2,7 +2,8 @@
 # pruebas de claude-fedora.sh
 # todo en local: llave de mentira, servidor falso y .deb falso
 # no usa internet y no toca tu instalacion de claude
-# shellcheck disable=SC2317,SC2329
+# las variables (REPO, FPR, ARCH...) las usa el script que se carga con source
+# shellcheck disable=SC2034,SC2317,SC2329
 set -uo pipefail
 export LC_ALL=C
 
